@@ -1,6 +1,6 @@
 # Hey there! I'm Nikos. 👋
 
-🚀 **Frontend Team Lead at TurinTech** | 🤖 **Building an agentic AI platform** | 🧩 **Agentic engineering · Fullstack TypeScript (React, Angular, Node)**
+🚀 **Frontend Team Lead at TurinTech** | 🤖 **Agentic engineering** | 🧩 **Building an agentic AI platform · Fullstack TypeScript (React, Angular, Node)**
 
 ## 👨🏻‍💻 About Me
 
